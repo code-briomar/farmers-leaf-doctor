@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# ML
+*.h5
+*.tflite
+data/
+
+# Android
+*.apk
+*.aab
+.idea/
+.gradle/
+build/
+
+# OS
+.DS_Store
+
